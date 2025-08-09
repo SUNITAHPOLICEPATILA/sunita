@@ -1,2 +1,3 @@
 echo "This is my CV" > CV.txt
 echo "Skills: Python, Git, HTML, CSS, JavaScript" >
+echo "Hobbies: Reading, Painting, Hiking, Traveling"
